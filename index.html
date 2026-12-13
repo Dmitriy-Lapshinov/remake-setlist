@@ -79,7 +79,12 @@ body.catalog-stuck::before{content:"";position:fixed;z-index:39;top:0;left:0;rig
  font-family:"Dela Gothic One","Arial Black",sans-serif;
  font-weight:400;
 }
-.button.primary.share-button{background:var(--text);color:var(--app-bg)}
+/* Use Soft White for primary actions and neutral surfaces in the setlist controls. */
+.button.primary,.history-restore{background:var(--text);color:var(--app-bg)}
+.button.copy-button,.button.setlist-add,.history-switch,.setlist-set,.bottom-set-heading{
+ background:color-mix(in srgb,var(--text) 7%,var(--panel));
+}
+.button.copy-button,.button.setlist-add,.setlist-set-title,.bottom-set-heading{color:var(--text)}
 </style>
 </head>
 <body>
